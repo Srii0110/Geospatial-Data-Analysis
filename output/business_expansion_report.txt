@@ -1,0 +1,18 @@
+
+Geospatial Data Analysis Report
+--------------------------------
+
+Recommended Expansion Areas:
+
+        City  Latitude  Longitude  Sales DemandLevel StorePresence
+0  Hyderabad    17.385    78.4867  95000        High           Low
+
+Insights:
+1. Hyderabad shows high demand with low store presence.
+2. Additional stores may improve business growth in these regions.
+3. Regions with high sales indicate strong customer engagement.
+
+Suggestions:
+- Open new branches in high-demand areas
+- Increase marketing in medium-demand cities
+- Improve store accessibility

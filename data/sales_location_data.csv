@@ -1,0 +1,9 @@
+City,Latitude,Longitude,Sales,DemandLevel,StorePresence
+Hyderabad,17.3850,78.4867,95000,High,Low
+Bengaluru,12.9716,77.5946,87000,High,Medium
+Chennai,13.0827,80.2707,62000,Medium,High
+Mumbai,19.0760,72.8777,99000,High,High
+Pune,18.5204,73.8567,70000,Medium,Low
+Delhi,28.7041,77.1025,92000,High,Medium
+Kolkata,22.5726,88.3639,54000,Low,Low
+Ahmedabad,23.0225,72.5714,68000,Medium,Low
